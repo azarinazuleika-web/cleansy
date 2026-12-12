@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layanan | CLEANSY</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        ><button class="menu-toggle" aria-label="Buka menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Beranda</a
+          ><a class="active" href="layanan.html">Layanan</a
+          ><a href="booking.html">Booking</a><a href="riwayat.html">Riwayat</a>
+        </div>
+        <a class="btn btn-small nav-cta" href="booking.html"
+          >Pesan Sekarang <span>↗</span></a
+        >
+      </nav>
+    </header>
+    <main class="container page-main">
+      <div class="page-intro">
+        <div class="eyebrow">CHOOSE YOUR CARE</div>
+        <h1>Paket layanan<br /><span>untuk setiap perjalanan.</span></h1>
+        <p>
+          Pilih jenis kendaraan dan paket pencucian yang sesuai dengan
+          kebutuhanmu.
+        </p>
+      </div>
+      <div class="filter-row">
+        <div>
+          <button class="filter-btn active" data-filter="all">Semua</button
+          ><button class="filter-btn" data-filter="Mobil">Mobil</button
+          ><button class="filter-btn" data-filter="Motor">Motor</button>
+        </div>
+        <span class="muted" id="service-count">6 paket tersedia</span>
+      </div>
+      <section
+        class="package-grid"
+        id="package-grid"
+        aria-live="polite"
+      ></section>
+      <div class="note-panel">
+        <span>ⓘ</span>
+        <p>
+          Harga yang tertera merupakan harga simulasi untuk kebutuhan
+          demonstrasi aplikasi UAS. Pilih tombol pesan untuk melanjutkan ke
+          formulir booking.
+        </p>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <p>© 2026 CLEANSY. Vehicle Wash Booking.</p>
+        <span>Clean ride, clear mind.</span>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

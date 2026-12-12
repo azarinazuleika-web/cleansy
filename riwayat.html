@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riwayat Booking | CLEANSY</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        ><button class="menu-toggle" aria-label="Buka menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Beranda</a><a href="layanan.html">Layanan</a
+          ><a href="booking.html">Booking</a
+          ><a class="active" href="riwayat.html">Riwayat</a>
+        </div>
+        <a class="btn btn-small nav-cta" href="booking.html"
+          >Pesan Sekarang <span>↗</span></a
+        >
+      </nav>
+    </header>
+    <main class="container page-main">
+      <div class="page-intro">
+        <div class="eyebrow">BOOKING HISTORY</div>
+        <h1>Semua pesanan,<br /><span>tersimpan rapi.</span></h1>
+        <p>Lihat kembali detail pemesanan yang tersimpan pada perangkat ini.</p>
+      </div>
+      <div class="history-toolbar">
+        <div>
+          <h2>Riwayat pemesanan</h2>
+          <p class="muted">Data tersimpan menggunakan LocalStorage browser.</p>
+        </div>
+        <button class="btn btn-outline btn-small" id="clear-history">
+          Hapus semua riwayat
+        </button>
+      </div>
+      <section
+        id="history-list"
+        class="history-list"
+        aria-live="polite"
+      ></section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <p>© 2026 CLEANSY. Vehicle Wash Booking.</p>
+        <span>Clean ride, clear mind.</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | CLEANSY</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        ><button class="menu-toggle" aria-label="Buka menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Beranda</a><a href="layanan.html">Layanan</a
+          ><a class="active" href="booking.html">Booking</a
+          ><a href="riwayat.html">Riwayat</a>
+        </div>
+        <a class="btn btn-small nav-cta" href="booking.html"
+          >Pesan Sekarang <span>↗</span></a
+        >
+      </nav>
+    </header>
+    <main class="container page-main">
+      <div class="page-intro">
+        <div class="eyebrow">BOOK YOUR SLOT</div>
+        <h1>Atur jadwal,<br /><span>kami siap membersihkan.</span></h1>
+        <p>Lengkapi data berikut untuk membuat pemesanan layanan CLEANSY.</p>
+      </div>
+      <div class="booking-layout">
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-section">
+            <div class="form-heading">
+              <span>01</span>
+              <div>
+                <h2>Data pelanggan</h2>
+                <p>Masukkan informasi yang dapat dihubungi.</p>
+              </div>
+            </div>
+            <div class="field-grid">
+              <label
+                >Nama lengkap<input
+                  type="text"
+                  id="customer-name"
+                  placeholder="Contoh: Andi Pratama"
+                  required /></label
+              ><label
+                >Nomor WhatsApp<input
+                  type="tel"
+                  id="customer-phone"
+                  placeholder="08xxxxxxxxxx"
+                  required
+              /></label>
+            </div>
+          </div>
+          <div class="form-section">
+            <div class="form-heading">
+              <span>02</span>
+              <div>
+                <h2>Detail kendaraan</h2>
+                <p>Pilih kendaraan dan paket pencucian.</p>
+              </div>
+            </div>
+            <div class="field-grid">
+              <label
+                >Jenis kendaraan<select id="vehicle-type" required>
+                  <option value="">Pilih kendaraan</option>
+                  <option value="Mobil">Mobil</option>
+                  <option value="Motor">Motor</option>
+                </select></label
+              ><label
+                >Nomor polisi<input
+                  type="text"
+                  id="plate-number"
+                  placeholder="Contoh: A 1234 BC"
+                  required
+              /></label>
+            </div>
+            <label
+              >Pilih paket layanan<select id="package-select" required>
+                <option value="">Pilih jenis kendaraan terlebih dahulu</option>
+              </select></label
+            >
+          </div>
+          <div class="form-section">
+            <div class="form-heading">
+              <span>03</span>
+              <div>
+                <h2>Jadwal booking</h2>
+                <p>Pilih tanggal dan waktu kedatangan.</p>
+              </div>
+            </div>
+            <div class="field-grid">
+              <label
+                >Tanggal<input type="date" id="booking-date" required /></label
+              ><label
+                >Jam kedatangan<select id="booking-time" required>
+                  <option value="">Pilih jam</option>
+                  <option>09.00 - 10.00</option>
+                  <option>10.00 - 11.00</option>
+                  <option>11.00 - 12.00</option>
+                  <option>13.00 - 14.00</option>
+                  <option>14.00 - 15.00</option>
+                  <option>15.00 - 16.00</option>
+                  <option>16.00 - 17.00</option>
+                </select></label
+              >
+            </div>
+            <label
+              >Catatan tambahan <span class="optional">(opsional)</span
+              ><textarea
+                id="booking-note"
+                rows="3"
+                placeholder="Tulis catatan jika ada..."
+              ></textarea>
+            </label>
+          </div>
+          <div class="form-error" id="form-error" role="alert"></div>
+          <button class="btn submit-btn" type="submit">
+            Konfirmasi Pemesanan <span>→</span>
+          </button>
+        </form>
+        <aside class="summary-card">
+          <div class="summary-top">
+            <span class="summary-icon">✦</span
+            ><span class="card-kicker">YOUR BOOKING</span>
+            <h2>Ringkasan pilihan</h2>
+            <p>Detail paket yang kamu pilih akan muncul di sini.</p>
+          </div>
+          <div class="summary-line">
+            <span>Kendaraan</span><strong id="summary-vehicle">—</strong>
+          </div>
+          <div class="summary-line">
+            <span>Paket</span><strong id="summary-package">—</strong>
+          </div>
+          <div class="summary-total">
+            <span>Estimasi biaya</span><strong id="summary-price">Rp0</strong>
+          </div>
+          <small class="muted"
+            >Pembayaran dilakukan langsung di lokasi layanan.</small
+          >
+        </aside>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">C</span>CLEANSY<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <p>© 2026 CLEANSY. Vehicle Wash Booking.</p>
+        <span>Clean ride, clear mind.</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
